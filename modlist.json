@@ -1,5 +1,5 @@
 {
-  "name": "Phobia pack",
+  "name": "Repo Phobia modpack",
   "mods": [
     "BepInEx-BepInExPack",
     { "id": "Zehs-REPOLib" },
