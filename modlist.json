@@ -1,0 +1,9 @@
+{
+  "name": "Phobia pack",
+  "mods": [
+    "BepInEx-BepInExPack",
+    { "id": "Zehs-REPOLib" },
+    { "id": "Phobia-REPO_Phobia", "url": "https://beadman-gaffer.duckdns.org/local/RepoPhobiaTeam-RepoPhobia-0.4.0.zip" },
+    { "id": "Phobia-Example_Local_Mod", "path": "mods/Example_Local_Mod", "enabled": false }
+  ]
+}
