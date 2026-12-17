@@ -3,6 +3,6 @@
   "mods": [
     "BepInEx-BepInExPack",
     { "id": "Zehs-REPOLib" },
-    { "id": "Phobia-REPO_Phobia", "url": "https://beadman-gaffer.duckdns.org/local/RepoPhobiaTeam-RepoPhobia-0.5.5.zip" }
+    { "id": "Phobia-REPO_Phobia", "url": "https://beadman-gaffer.duckdns.org/local/RepoPhobiaTeam-RepoPhobia-0.5.6.zip" }
   ]
 }
